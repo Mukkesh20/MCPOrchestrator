@@ -1,7 +1,7 @@
 # Enhanced MCP-Orchestrator
 
 An advanced MCP (Model Context Protocol) proxy with middleware support, dynamic server generation, and a chat playground. Group MCP servers into namespaces, host them as NowMCPOrchestrator, and assign public endpoints (SSE or Streamable HTTP), with auth. One-click to switch a namespace for an endpoint.
-Generally developers can use NowMCPOrchestratoras infrastructure to host dynamically composed MCP servers through a unified endpoint, and build agents on top of it.
+Generally developers can use NowMCPOrchestratoras infrastructure to host dynamically composed MCP servers through a unified endpoint, and build agents on top of it. Dummy Change
 
 ## Features
 
